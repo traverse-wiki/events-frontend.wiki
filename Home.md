@@ -1,4 +1,6 @@
-Minimal features for Milestone 1:
+[Articles To Read](https://github.com/traverse-wiki/events-frontend/wiki/Articles)
+
+[Minimal features for Milestone 1](https://github.com/traverse-wiki/events-frontend/milestone/1):
 
  - [ ] A list of events read from a data source
  - [ ] Events have a details view
