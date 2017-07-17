@@ -1,0 +1,1 @@
+http://codeinthehole.com/tips/pull-requests-and-other-good-practices-for-teams-using-github/
