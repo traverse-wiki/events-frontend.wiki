@@ -16,5 +16,7 @@
 * https://css-tricks.com/intro-firebase-react/
 
 ### Prod Dev
+* Reverse Engineering A Successful Lifestyle Business
+  http://www.toomas.net/2017/07/18/reverse-engineering-a-successful-lifestyle-business-heres-everything-ive-learned-from-reading-indiehackers-com/
 * On building products by Facebook's Design VP:
   https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb
